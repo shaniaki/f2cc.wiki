@@ -16,7 +16,7 @@ branches:
 - applying a series of model-to-model transformations for exploiting different types of parallelism;
 - synthesizing backend code from the modified model.
 
-![f2cc_exec_flow.png](images/f2cc_exec_flow.png)
+![f2cc_exec_flow.png](https://raw.githubusercontent.com/wiki/shaniaki/f2cc/images/f2cc_exec_flow.png)
 
 ## Version 0.1 (stable)
 
