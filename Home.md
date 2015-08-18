@@ -8,7 +8,7 @@ parallel execution on a CUDA-enabled NVIDIA graphics card.
 
 # Overview
 
-There are two versions available for f2cc: a stable version [0.1](../releases/tag/release-0.1), and an experimental one [0.2pa](../releases/tag/release-0.2pa). Their execution flow is
+There are two versions available for f2cc: a stable version [0.1](https://github.com/shaniaki/f2cc/releases/tag/release-0.1), and an experimental one [0.2pa](https://github.com/shaniaki/f2cc/releases/tag/release-0.2pa). Their execution flow is
 shown in the picture below, and follows the same pattern for both
 branches:
 
@@ -16,7 +16,7 @@ branches:
 - applying a series of model-to-model transformations for exploiting different types of parallelism;
 - synthesizing backend code from the modified model.
 
-![f2cc_exec_flow.png](images/f2cc_exec_flow.png)
+[[images/f2cc_exec_flow.png|align=center]]
 
 ## Version 0.1 (stable)
 
@@ -44,7 +44,7 @@ The tool recognizes simple data parallel patterns in a model
 (split-map-merge, as shown in the picture below), coalesces them into
 ParallelMapSY processes and generates CUDA code for such regions.
 
-![f2cc_01_model.png](images/f2cc_01_model.png)
+[[images/f2cc_01_model.png|align=center]]
 
 ## Version 0.2pa (experimental)
 
@@ -83,7 +83,7 @@ leaf process types:
 The transformations performed during the design flow are suggested by
 the animation below (click on the animation for a large version).
 
-![f2cc_animation_thumb.png](images/f2cc_animation_thumb.gif)
+[[images/f2cc_animation_thumb.gif|align=center]]
 
 
 >Currently, the tool generates both C and CUDA code, but in order to
